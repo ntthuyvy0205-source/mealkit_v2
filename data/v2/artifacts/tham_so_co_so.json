@@ -1,0 +1,12 @@
+{
+  "BPR-MF": {
+    "so_chieu": 16,
+    "toc_do": 0.05,
+    "chuan_hoa": 0.01
+  },
+  "ALS": {
+    "so_chieu": 16,
+    "chuan_hoa": 0.5,
+    "alpha": 40.0
+  }
+}
